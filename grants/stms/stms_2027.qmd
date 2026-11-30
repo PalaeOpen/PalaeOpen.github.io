@@ -1,5 +1,5 @@
 ---
-date: 2026/03/24
+date: 2027/12/01
 date-format: long
 date-modified: last-modified
 format:
@@ -7,9 +7,9 @@ format:
     embed-resources: true
 ---
 
-# 3rd Open Call for Short-Term Scientific Missions (STSMs) 2026
+# Open Call for Short-Term Scientific Missions (STSMs) 2027
    
-We are pleased to announce the next call for STSM grant applications for the PalaeOpen COST Action for the year 2026.  
+We are pleased to announce the next call for STSM grant applications for the PalaeOpen COST Action.
    
 ## Purpose of STSMs 
 
@@ -21,9 +21,10 @@ Priority will be given to proposals meeting the goals of grant period 2 "getting
 
 ::: {.callout-red}
 ### Timeline
-* **April 21th 2026**: application period ends
-* **April 30th 2026**: Notification of results
-* **STSMs must end before September 15th 2026** to allow time for reporting and reimbursement.
+* **January 29th 2027**: application period ends
+* **March 1st 2027**: first start of STSMs
+* **STSMs must end before September 15th 2027** to allow time for reporting and reimbursement
+* A second call may be launched in spring 2027 depending on the outcomes of the first call
 :::
 
 ## Eligibility   
