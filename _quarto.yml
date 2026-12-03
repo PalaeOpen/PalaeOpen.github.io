@@ -61,7 +61,7 @@ website:
       - text: Grants
         menu:
           - text: Open Call for STSM Grants
-            href: grants/stms/stms_2026_3ndcall.qmd
+            href: grants/stms/stms_2027.qmd
 
     right:
       - text: Join us!
