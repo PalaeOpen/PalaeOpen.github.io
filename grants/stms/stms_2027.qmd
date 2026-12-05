@@ -1,5 +1,5 @@
 ---
-date: 2026/12/01
+date: 2026/12/05
 date-format: long
 date-modified: last-modified
 format:
@@ -22,6 +22,7 @@ Priority will be given to proposals meeting the goals of grant period 2 "getting
 ::: {.callout-red}
 ### Timeline
 * **January 29th 2027**: application period ends
+* **February 12th 2027**: notification of results
 * **March 1st 2027**: first start of STSMs
 * **STSMs must end before September 15th 2027** to allow time for reporting and reimbursement
 * A second call may be launched in spring 2027 depending on the outcomes of the first call
